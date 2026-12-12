@@ -17,6 +17,6 @@ jobs:
         with:
           feed_list: "https://hackernoon.com/u/element/feed"
           max_post_count: 4
-          template: "- [$title]($url) *($date)*$newline"
+          template: "$newline- [$title]($url) *($date)*"
           date_format: "mmm yyyy"
           commit_message: "Update latest articles"
