@@ -4,6 +4,8 @@
 
 > I build iOS products in **trading, fintech and automotive**, lead engineering teams, and ship privacy-first Mac apps and tools for AI-assisted development.
 
+**Open to:** Lead iOS, Staff iOS and iOS Architect roles focused on real-time systems · [CV and mentoring →](https://maxim-egorov.dev)
+
 ![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/-SwiftUI-0062D3?style=flat-square&logo=swift&logoColor=white)
 ![Metal](https://img.shields.io/badge/-Metal-000000?style=flat-square&logo=apple&logoColor=white)
@@ -11,9 +13,10 @@
 
 ## Selected Work
 
-- 📈 **B2Trader / B2Broker** — Leading iOS development for a real-time trading platform
-- 🚐 **Arrival** — Modular iOS architecture and live vehicle telemetry
-- ⚡ **Charge Cars** — Built the electric Mustang companion app end-to-end
+- 📈 **B2Trader / B2Broker** — Leading a team of 6 iOS engineers on a real-time SwiftUI trading app covering 3,000+ instruments
+- 🚐 **Arrival** — Split the codebase into 12+ Swift packages, built Combine + Protobuf vehicle telemetry, 95%+ test coverage on owned modules
+- ⚡ **Charge Cars** — Sole iOS engineer on the electric Mustang companion app: remote lock, climate, charging and trips over BLE
+- 🪙 **Cryptopay** — Migrated ~70% of an Objective-C crypto wallet to Swift with no feature freeze; crash-free sessions from low 80s to 98%
 
 [Full experience →](https://maxim-egorov.dev/#work)
 
@@ -53,29 +56,37 @@ Built solo at **[uAgency](https://uagency.dev)**. On-device by default, no accou
 
 </details>
 
-## Research
+## Writing
+
+<!-- BLOG-POST-LIST:START -->
+- [SwiftData, Core Data, or GRDB: Choose by the Queries You Actually Run](https://hackernoon.com/swiftdata-core-data-or-grdb-choose-by-the-queries-you-actually-run) *(Aug 2026)*
+- [iOS Data Storage: Classify Your Data Before You Choose a Database](https://hackernoon.com/ios-data-storage-classify-your-data-before-you-choose-a-database) *(Aug 2026)*
+- [SwiftUI's @State Is Now a Macro — What It Means for You](https://hackernoon.com/swiftuis-state-is-now-a-macro-what-it-means-for-you) *(Jun 2026)*
+- [SwiftUI Performance Is Not About Views. It Is About Diffing](https://hackernoon.com/swiftui-performance-is-not-about-views-it-is-about-diffing) *(May 2026)*
+<!-- BLOG-POST-LIST:END -->
+
+[All writing →](https://maxim-egorov.dev/writing/) · [HackerNoon →](https://hackernoon.com/u/element)
+
+<details>
+<summary>🎤 Speaking</summary>
+
+- **[Why CLI Utilities and Warp Are the Best Format for Communicating with Agents](https://podlodka.io/aicrew)** — Podlodka AI Crew, 2025
+
+</details>
+
+<details>
+<summary>🔐 Research: historical ciphers at Cipher Atelier</summary>
 
 Founder of **[Cipher Atelier](https://github.com/Cipher-Atelier/research-index)** — a community researching historical ciphers with code and AI-assisted source analysis.
 
 - ✉️ **[Anna Tichá postcards](https://github.com/Cipher-Atelier/anna-ticha-cipher-postcards)** — Working readings of encrypted Czech correspondence
 - 🔑 **[Malsburg, 1637](https://github.com/Cipher-Atelier/malsburg-cipher-letter-1637)** — A proposed 510-letter cipher reading with reproducible code
 
+154 postcard readings submitted to the [HCPortal AI Decipherment Register](https://ai.hcportal.eu/register/?q=Maxim+Egorov&size=all#register), with selected readings independently reviewed.
+
 Partial results, documented uncertainties and verification status: [research notes →](https://maxim-egorov.dev/research/)
 
-## Speaking & Writing
-
-**🎤 Speaking**
-
-- **[Why CLI Utilities and Warp Are the Best Format for Communicating with Agents](https://podlodka.io/aicrew)** — Podlodka AI Crew, 2025
-
-**📝 Recent writing**
-
-- [SwiftData, Core Data, or GRDB: Choose by the Queries You Actually Run](https://hackernoon.com/swiftdata-core-data-or-grdb-choose-by-the-queries-you-actually-run) *(Aug 2026)*
-- [iOS Data Storage: Classify Your Data Before You Choose a Database](https://hackernoon.com/ios-data-storage-classify-your-data-before-you-choose-a-database) *(Aug 2026)*
-- [SwiftUI's @State Is Now a Macro — What It Means for You](https://hackernoon.com/swiftuis-state-is-now-a-macro-what-it-means-for-you) *(Jun 2026)*
-- [SwiftUI Performance Is Not About Views. It Is About Diffing](https://hackernoon.com/swiftui-performance-is-not-about-views-it-is-about-diffing) *(May 2026)*
-
-[All writing →](https://maxim-egorov.dev/writing/) · [HackerNoon →](https://hackernoon.com/u/element)
+</details>
 
 ## Connect
 
