@@ -62,8 +62,7 @@ Built solo at **[uAgency](https://uagency.dev)**. On-device by default, no accou
 - [SwiftData, Core Data, or GRDB: Choose by the Queries You Actually Run](https://hackernoon.com/swiftdata-core-data-or-grdb-choose-by-the-queries-you-actually-run?source=rss) *(Aug 2026)*
 - [iOS Data Storage: Classify Your Data Before You Choose a Database](https://hackernoon.com/ios-data-storage-classify-your-data-before-you-choose-a-database?source=rss) *(Aug 2026)*
 - [SwiftUI’s @State Is Now a Macro - What It Means for You](https://hackernoon.com/swiftuis-state-is-now-a-macro-what-it-means-for-you?source=rss) *(Jun 2026)*
-- [SwiftUI Performance Is Not About Views. It Is About Diffing](https://hackernoon.com/swiftui-performance-is-not-about-views-it-is-about-diffing?source=rss) *(May 2026)*
-<!-- BLOG-POST-LIST:END -->
+- [SwiftUI Performance Is Not About Views. It Is About Diffing](https://hackernoon.com/swiftui-performance-is-not-about-views-it-is-about-diffing?source=rss) *(May 2026)*<!-- BLOG-POST-LIST:END -->
 
 [All writing →](https://maxim-egorov.dev/writing/) · [HackerNoon →](https://hackernoon.com/u/element)
 
