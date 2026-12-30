@@ -13,7 +13,7 @@
 
 ## Selected Work
 
-- 📈 **B2Broker** — I worked on an app for managing brokerage accounts, then moved to B2Trader, a multi-asset trading platform. I led a six-person iOS team. We built an SDK that lets brokers add trading to their apps. I’m now B2Trader’s sole iOS engineer. I direct AI coding agents, review code and own releases.
+- 📈 **B2Broker** — I worked on an app for managing brokerage accounts, then moved to B2Trader, a multi-asset trading platform. I led the iOS team that built an SDK so brokers can add trading to their apps. I’m now B2Trader’s sole iOS engineer. I direct AI coding agents, review code and own releases.
 - 🚐 **Arrival** — Split the codebase into 12+ Swift packages, built Combine + Protobuf vehicle telemetry, 95%+ test coverage on owned modules
 - ⚡ **Charge Cars** — Sole iOS engineer on the electric Mustang companion app: remote lock, climate, charging and trips over BLE
 - 🪙 **Cryptopay** — Migrated ~70% of an Objective-C crypto wallet to Swift with no feature freeze; crash-free sessions from low 80s to 98%
