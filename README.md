@@ -2,7 +2,7 @@
 
 📍 **Belgrade, Serbia** · 💼 **Lead iOS & AI Engineer @B2Broker** · 12+ yrs in the Apple ecosystem
 
-> I build iOS products in **trading, fintech and automotive**, lead engineering teams, and ship privacy-first Mac apps and tools for AI-assisted development.
+> I build iOS products in **trading, fintech and automotive**, privacy-first Mac apps and tools for AI-assisted development.
 
 **Open to:** Lead iOS, Staff iOS and iOS Architect roles focused on real-time systems · [CV and mentoring →](https://maxim-egorov.dev)
 
@@ -13,7 +13,7 @@
 
 ## Selected Work
 
-- 📈 **B2Trader / B2Broker** — Leading a team of 6 iOS engineers on a real-time SwiftUI trading app covering 3,000+ instruments
+- 📈 **B2Core & B2Trader at B2Broker** — I led a six-person iOS team, including myself. I’m now the sole iOS engineer on B2Trader. I direct AI coding agents, review their changes and own architecture and releases.
 - 🚐 **Arrival** — Split the codebase into 12+ Swift packages, built Combine + Protobuf vehicle telemetry, 95%+ test coverage on owned modules
 - ⚡ **Charge Cars** — Sole iOS engineer on the electric Mustang companion app: remote lock, climate, charging and trips over BLE
 - 🪙 **Cryptopay** — Migrated ~70% of an Objective-C crypto wallet to Swift with no feature freeze; crash-free sessions from low 80s to 98%
